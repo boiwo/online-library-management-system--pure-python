@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Persist Borrow",
+    "author": "A",
+    "genre": "G",
+    "isbn": "PB-1",
+    "available": false,
+    "favorited_by": []
+  }
+]

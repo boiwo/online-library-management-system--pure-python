@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "name": "PersistU",
+    "email": "",
+    "borrowed_isbns": [
+      "PB-1"
+    ],
+    "favorites": []
+  }
+]
